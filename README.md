@@ -17,6 +17,8 @@ Coming next: meeting notes → actions, inbox triage, interview prep, salary neg
 
 [![Tailor my CV](01-tailor-my-cv/thumbnail.png)](01-tailor-my-cv/video.mp4)
 
+Videos use an AI-generated voice-over and original background music.
+
 ## How to add a skill to Claude (1 minute)
 
 1. Download the `.skill` file of the skill you want.

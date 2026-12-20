@@ -11,7 +11,7 @@ By [Mohamed Ben Lakhoua](https://www.linkedin.com/in/mohamed-ben-lakhoua/) · [M
 
 | # | Skill | What it does | Video | Get it |
 |---|---|---|---|---|
-| 1 | **[Tailor my CV](01-tailor-my-cv/)** | Paste a job ad and your CV: get a CV and cover letter matched to the job, the gaps a recruiter will spot, and a scam check. Nothing invented. | [▶ 1 min](01-tailor-my-cv/video.mp4) | [Skill](01-tailor-my-cv/tailor-my-cv.skill) · [Checklist](01-tailor-my-cv/checklist.md) |
+| 1 | **[Tailor my CV](01-tailor-my-cv/)** | Paste a job ad and your CV: get a CV and cover letter matched to the job, the gaps a recruiter will spot, and a scam check. Nothing invented. | [▶ 1.5 min](01-tailor-my-cv/video.mp4) | [Skill (.zip)](01-tailor-my-cv/tailor-my-cv.zip) · [Test files](01-tailor-my-cv/test/) · [Checklist](01-tailor-my-cv/checklist.md) |
 
 Coming next: meeting notes → actions, inbox triage, interview prep, salary negotiation, hard-conversation prep, decision helper, weekly plan, explain it simply, learn anything in 30 days, spot the scam, one-page project kick-off.
 
@@ -19,13 +19,26 @@ Coming next: meeting notes → actions, inbox triage, interview prep, salary neg
 
 Videos use an AI-generated voice-over and original background music.
 
-## How to add a skill to Claude (1 minute)
+## How to use a skill (3 minutes, no technical knowledge needed)
 
-1. Download the `.skill` file of the skill you want.
-2. In the Claude app: **Settings → Capabilities → Skills → Upload skill**, and choose the file. (Menu names can differ slightly by app version.)
-3. Ask Claude normally, for example: *"Here is a job ad and my CV, tailor my CV for it."* The skill switches on by itself.
+You need Claude on the **web (claude.ai) or the desktop app**. That is where you upload skills.
 
-Prefer to read the method? Each folder also has the `SKILL.md` in plain text and a no-AI checklist.
+**1. Download the skill.** Open the skill's folder above and click the `.zip` file, then **Download raw file** (the ⬇ icon). Keep it zipped.
+
+**2. Add it to Claude.**
+- Go to **[claude.ai/plugins](https://claude.ai/plugins)** (in the left sidebar: **Plugins**; in the new look it may be under **Explore**).
+- Click **Add**, then **Upload plugin**, and choose the `.zip` file you downloaded.
+- The skill now appears in **Your plugins**. Make sure it is switched on.
+
+**3. Use it.**
+- Start a new chat, type **/** and pick the skill (for example **tailor-my-cv**). You can also just ask normally, for example: *"Here is a job ad and my CV, tailor my CV for it."*
+- Paste or attach what the skill asks for. For Tailor my CV: the job ad and your CV.
+
+**Try it first with our test files** (a fictional job ad and CV) in each skill's `test/` folder.
+
+**Don't see Plugins or Upload?** On a work account, your organisation may have turned skills off: ask your Claude admin. Menu names can change slightly between app versions; Claude's help centre has the latest steps.
+
+Every skill folder also has the method in plain text (`SKILL.md`) and a no-AI checklist (`checklist.md`).
 
 ## Principles behind every skill
 

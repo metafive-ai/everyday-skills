@@ -31,7 +31,7 @@ A table with one row per action:
 | # | Action (starts with a verb) | Owner | Due | Notes |
 
 - One action per row; split "Sam will call the client and update the budget" into two rows.
-- Turn vague items into checkable ones only by rewording, not by adding facts: "look into pricing" → "Compare pricing options and share a summary". Mark it 🟡 vague if the notes don't say what "done" means.
+- Keep each action's original scope: never add a deliverable the notes don't mention. "Look into pricing" stays "Look into pricing", marked 🟡 vague, with a question in "what's missing": "What does done look like for this?"
 - Flag ⚠️ any row with **Owner: ?** or **Due: ?**: these are the actions that usually get lost.
 - If one person has most of the actions, say so neutrally.
 

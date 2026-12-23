@@ -12,10 +12,11 @@ By [Mohamed Ben Lakhoua](https://www.linkedin.com/in/mohamed-ben-lakhoua/) · [M
 | # | Skill | What it does | Video | Get it |
 |---|---|---|---|---|
 | 1 | **[Tailor my CV](01-tailor-my-cv/)** | Paste a job ad and your CV: get a CV and cover letter matched to the job, the gaps a recruiter will spot, and a scam check. Nothing invented. | [▶ 1.5 min](01-tailor-my-cv/video.mp4) | [Skill (.zip)](01-tailor-my-cv/tailor-my-cv.zip) · [Test files](01-tailor-my-cv/test/) · [Checklist](01-tailor-my-cv/checklist.md) |
+| 2 | **[Meeting notes → actions](02-meeting-notes-to-actions/)** | Paste messy meeting notes: get the decisions, who does what by when, open questions, a scam check and a follow-up message ready to send. Missing owners and dates are flagged, never guessed. | [▶ 1.5 min](02-meeting-notes-to-actions/video.mp4) | [Skill (.zip)](02-meeting-notes-to-actions/meeting-notes-to-actions.zip) · [Test files](02-meeting-notes-to-actions/test/) · [Checklist](02-meeting-notes-to-actions/checklist.md) |
 
-Coming next: meeting notes → actions, inbox triage, interview prep, salary negotiation, hard-conversation prep, decision helper, weekly plan, explain it simply, learn anything in 30 days, spot the scam, one-page project kick-off.
+Coming next: inbox triage (with drafted replies), interview prep, salary negotiation, hard-conversation prep, decision helper, weekly plan, explain it simply, learn anything in 30 days, spot the scam, one-page project kick-off.
 
-[![Tailor my CV](01-tailor-my-cv/thumbnail.png)](01-tailor-my-cv/video.mp4)
+[![Tailor my CV](01-tailor-my-cv/thumbnail.png)](01-tailor-my-cv/video.mp4) [![Meeting notes → actions](02-meeting-notes-to-actions/thumbnail.png)](02-meeting-notes-to-actions/video.mp4)
 
 Videos use an AI-generated voice-over and original background music.
 

@@ -27,6 +27,7 @@ The same method as the skill, done by hand. Do it within 5 working days, while m
 ## 6. Actions (5 min)
 - [ ] Verb first, testable, linked to a factor.
 - [ ] Type: prevent · detect · mitigate · process.
+- [ ] For each action, **how we'll know it worked**: a check that proves the fix (e.g. replay the failure in test and confirm the right person gets paged before the same impact builds up).
 - [ ] Owner and due date agreed in the review. Unknown? Write **?** and get it assigned.
 - [ ] No "be more careful".
 

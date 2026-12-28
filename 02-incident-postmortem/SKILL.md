@@ -45,11 +45,13 @@ Two short lists. "Lucky" is anything that limited impact by chance (low traffic 
 
 ## Step 7: actions
 
-| # | Action (verb first, testable) | Type | Owner | Due | Priority |
+| # | Action (verb first, testable) | Type | How we'll know it worked | Owner | Due | Priority |
 
 - Types: prevent, detect, mitigate, process.
-- Each action maps to a contributing factor; no generic actions like "be more careful".
+- Each action maps to a contributing factor, or to an open risk from Step 8 (such as rotating a leaked secret); no generic actions like "be more careful".
+- Priority: **High** = the risk is still open or blocks a redeploy; **Medium** = reduces the chance or impact of a repeat; **Low** = nice to have. Say it is a suggestion for the review.
 - Owner or due date not in the input → **"Owner: ?"** / **"Due: ?"** flagged ⚠️. Do not assign people yourself.
+- **How we'll know it worked**: one concrete check that proves the fix, not just that the task was done. Example: replay the failure in a test or staging environment and confirm the alert pages the right person before the same user impact builds up; or run the new CI check against the bad config and confirm it fails the build. Propose the check from the action and the factor it addresses, marked as a suggestion for the team to agree. If no test is possible, say what to watch in production and for how long.
 - Prefer a few strong actions (guardrails, alerts, automation) over many weak ones.
 
 ## Step 8: risks found in the input

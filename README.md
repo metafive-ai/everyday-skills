@@ -47,7 +47,7 @@ Every skill folder also has the method in plain text (`SKILL.md`) and a no-AI ch
 - **Honest output.** The skills never invent facts about you; they reorganise what you give them and say clearly what is missing.
 - **Useful this week.** Each skill solves one everyday problem in minutes.
 - **Your data stays yours.** Nothing here collects data; the skills run inside your own Claude account.
-- **Safety first.** Skills flag real risks in their topic: secrets pasted in the input, irreversible actions, missing backups or rollback.
+- **Safety first.** Skills flag the real risks of their topic: scams in job ads, secrets pasted in logs or exports, irreversible actions, missing backups or rollback.
 
 ## Licence
 
